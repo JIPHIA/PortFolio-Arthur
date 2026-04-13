@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Arthur Grulet — BTS SIO SISR, alternance EFS, administration systèmes et cybersécurité.">
+  <title>Arthur Grulet — Portfolio BTS SIO SISR</title>
+  <!-- Police lisible, chargée depuis Google Fonts (autorisé) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation fixe en haut -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="#accueil">Arthur Grulet</a>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" id="nav-toggle">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Ouvrir le menu</span>
+      </button>
+      <ul class="nav__list" id="nav-menu">
+        <li><a class="nav__link" href="#accueil" data-section="accueil">Accueil</a></li>
+        <li><a class="nav__link" href="#a-propos" data-section="a-propos">À propos</a></li>
+        <li><a class="nav__link" href="#competences" data-section="competences">Compétences</a></li>
+        <li><a class="nav__link" href="#projets" data-section="projets">Projets / Activités</a></li>
+        <li><a class="nav__link" href="#experiences" data-section="experiences">Expériences</a></li>
+        <li><a class="nav__link" href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1 : Accueil -->
+    <section id="accueil" class="section section--hero">
+      <div class="container fade-in">
+        <p class="hero__label">Étudiant BTS SIO — option SISR</p>
+        <h1 class="hero__title">Arthur Grulet</h1>
+        <p class="hero__tagline">Administration systèmes, réseaux et cybersécurité — parcours orienté fiabilité et sécurité du SI.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#a-propos">Découvrir mon parcours</a>
+          <a class="btn btn--outline btn--download" href="assets/documents/E5_arthur.pdf" download>
+            Dossier E5
+            <svg class="btn__icon-download" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </a>
+          <a class="btn btn--outline btn--download" href="assets/documents/E6_arthur.pdf" download>
+            Dossier E6
+            <svg class="btn__icon-download" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </a>
+          <a class="btn btn--outline btn--download" href="assets/documents/cv_arthur.pdf" download>
+            CV
+            <svg class="btn__icon-download" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 : À propos -->
+    <section id="a-propos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title fade-in">À propos</h2>
+        <div class="grid grid--2">
+          <div class="card fade-in">
+            <h3 class="card__title">Identité</h3>
+            <p><strong>Arthur Grulet</strong> — étudiant en <strong>BTS SIO SISR</strong>.</p>
+            <p>Passion : <strong>administration systèmes</strong> et <strong>cybersécurité</strong>.</p>
+          </div>
+          <div class="card fade-in">
+            <h3 class="card__title">Alternance — Établissement Français du Sang (EFS)</h3>
+            <p><strong>Entreprise :</strong> Établissement Français du Sang (EFS).</p>
+            <ul class="list">
+              <li>Organisme public de santé.</li>
+              <li>Environ 10&nbsp;000 collaborateurs.</li>
+              <li>Mission : collecte et distribution de produits sanguins.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card card--full fade-in">
+          <h3 class="card__title">Missions principales (alternance)</h3>
+          <ul class="list list--columns">
+            <li>Support utilisateur (niveau 1)</li>
+            <li>Administration systèmes et réseaux</li>
+            <li>Gestion Active Directory</li>
+            <li>GPO (politiques de sécurité)</li>
+            <li>Déploiement de postes</li>
+            <li>Gestion de parc informatique</li>
+          </ul>
+        </div>
+        <div class="card card--full fade-in">
+          <h3 class="card__title">Objectif professionnel</h3>
+          <p>Orientation : <strong>administration systèmes</strong> / <strong>cybersécurité</strong>. Volonté de <strong>progression technique</strong> continue.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 : Compétences -->
+    <section id="competences" class="section">
+      <div class="container">
+        <h2 class="section__title fade-in">Compétences</h2>
+        <div class="grid grid--2">
+          <div class="card fade-in">
+            <h3 class="card__title">Techniques</h3>
+            <ul class="tags" aria-label="Compétences techniques">
+              <li>Active Directory</li>
+              <li>GPO</li>
+              <li>Windows Server</li>
+              <li>Support IT</li>
+              <li>Réseau</li>
+              <li>PowerShell</li>
+              <li>GLPI</li>
+              <li>WSUS</li>
+            </ul>
+          </div>
+          <div class="card fade-in">
+            <h3 class="card__title">Soft skills</h3>
+            <ul class="list">
+              <li>Rigueur</li>
+              <li>Autonomie</li>
+              <li>Gestion du stress</li>
+              <li>Travail en équipe</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 : Projets / Activités -->
+    <section id="projets" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title fade-in">Projets / Activités</h2>
+        <p class="section__intro fade-in">Mises en avant issues du contexte professionnel et de la formation (E5).</p>
+        <div class="grid grid--projects">
+          <article class="card project fade-in">
+            <h3 class="card__title">Création de GPO</h3>
+            <ul class="list">
+              <li>Automatisation des configurations</li>
+              <li>Activation pavé numérique</li>
+              <li>Gestion sécurité et utilisateurs</li>
+            </ul>
+          </article>
+          <article class="card project fade-in">
+            <h3 class="card__title">Support informatique</h3>
+            <ul class="list">
+              <li>Traitement de tickets (mail / téléphone / outil)</li>
+              <li>Diagnostic matériel / logiciel / réseau</li>
+              <li>Résolution incidents</li>
+            </ul>
+          </article>
+          <article class="card project fade-in">
+            <h3 class="card__title">Migration Windows 11</h3>
+            <ul class="list">
+              <li>Migration de 790 postes</li>
+              <li>Standardisation</li>
+              <li>Sécurisation du parc</li>
+            </ul>
+          </article>
+          <article class="card project fade-in">
+            <h3 class="card__title">Mise en place WSUS</h3>
+            <ul class="list">
+              <li>Gestion centralisée des mises à jour</li>
+            </ul>
+          </article>
+          <article class="card project fade-in">
+            <h3 class="card__title">Gestion de parc (GLPI)</h3>
+            <ul class="list">
+              <li>Inventaire matériel</li>
+              <li>Suivi équipements</li>
+            </ul>
+          </article>
+          <article class="card project fade-in">
+            <h3 class="card__title">Serveur de masterisation</h3>
+            <ul class="list">
+              <li>Déploiement d’images systèmes</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 : Expériences -->
+    <section id="experiences" class="section">
+      <div class="container">
+        <h2 class="section__title fade-in">Expériences</h2>
+        <ol class="timeline">
+          <li class="timeline__item fade-in">
+            <h3 class="timeline__title">EFS — alternance</h3>
+            <p>Support, GPO, gestion de parc.</p>
+          </li>
+          <li class="timeline__item fade-in">
+            <h3 class="timeline__title">SPIE CHU <span class="timeline__type">— stage</span></h3>
+            <p>Support, proximité utilisateurs.</p>
+          </li>
+          <li class="timeline__item fade-in">
+            <h3 class="timeline__title">GRUAU <span class="timeline__type">— stage</span></h3>
+            <p>Maintenance, scripts.</p>
+          </li>
+          <li class="timeline__item fade-in">
+            <h3 class="timeline__title">CRONOS <span class="timeline__type">— stage</span></h3>
+            <p>Réparation PC.</p>
+          </li>
+          <li class="timeline__item fade-in">
+            <h3 class="timeline__title">GIP SIB <span class="timeline__type">— stage</span></h3>
+            <p>Wi-Fi, déploiement.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 6 : Contact -->
+    <section id="contact" class="section section--alt section--contact">
+      <div class="container fade-in">
+        <h2 class="section__title">Contact</h2>
+        <p class="contact__text">Pour un échange autour d’une alternance ou d’un projet, les coordonnées sont disponibles sur mon CV ou via mon profil professionnel.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer__text">&copy; <span id="year"></span> Arthur Grulet — Portfolio BTS SIO SISR</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
